@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration form</title>
+</head>
+<style>
+    body {font-family: "Times New Roman", serif;background-color: white;margin: 0;padding: 0;text-align: center;}
+    h1 {color: #333;font-size: 40px;margin-top: 35px; margin-bottom: 25px;}
+    hr {border: 0;border-top: 1px solid #ccc;}
+    form { margin-top: 35px;}
+    .form-group {margin: 20px;font-size: 22px; }
+    select { width: 230px;padding: 6px;font-size: 16px;box-sizing: border-box;}
+    textarea { width: 420px;height: 85px; padding: 6px;font-size:16px;font-family: monospace;box-sizing: border-box;}
+</style>
+<body>
+    <h1 align="center">Student Registration Form</h1>
+    <hr>
+    <form method="post" action="submit.html">
+        Full Name:
+        <input type="text" name="fullname" placeholder="Enter Your Full Name" required><br><br>
+        Email:
+        <input type="email" name="email" placeholder="Enter Your Email" required><br><br>
+        Password:
+        <input type="password" name="password" placeholder="Enter Your Password" required><br><br>
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other<br><br>
+        Course:
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="BBA">BBA</option>
+            <option value="MBA">MBA</option>
+        </select><br><br>
+        Contact No:
+        <input type="tel" name="contact" placeholder="Enter Your Contact Number"><br><br>
+        Address:
+        <textarea name="address" id="address" placeholder="Enter Your Address" rows="4" cols="50" required></textarea><br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+    <hr>
+    <p align="center">&copy; 2026 Student Registration Portal</p>
+</body>
+</html>
